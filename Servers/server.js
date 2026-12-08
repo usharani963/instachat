@@ -15,7 +15,7 @@ const app = express();
 const server = http.createServer(app);
 const io = socketIO(server, {
   cors: {
-    origin: "http://localhost:3000", // frontend URL
+    origin: "http://localhost:3001", // frontend URL
     methods: ["GET", "POST"],
   },
 });

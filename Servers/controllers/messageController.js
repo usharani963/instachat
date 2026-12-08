@@ -13,7 +13,7 @@ const sendMessage = async (req, res) => {
     });
 
     // Populate sender field with username
-    const fullMessage = await message.populate("sender", "username").execPopulate();
+    const fullMessage = await message.populate("sender", "username");
 
     res.json(fullMessage);
   } catch (error) {
@@ -47,7 +47,7 @@ const editMessage = async (req, res) => {
     await msg.save();
 
     // Populate sender field with username
-    const updatedMsg = await msg.populate("sender", "username").execPopulate();
+    const updatedMsg = await msg.populate("sender", "username");
 
     res.json(updatedMsg);
   } catch (error) {
